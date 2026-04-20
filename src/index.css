@@ -1,0 +1,59 @@
+:root {
+  --bg-base: #0f1117;
+  --bg-panel: #161921;
+  --bg-card: #1c2030;
+  --bg-hover: #222538;
+  --border: #2a2e42;
+  --border-light: #333750;
+  --text-primary: #e8eaf0;
+  --text-secondary: #8b90a8;
+  --text-muted: #555a72;
+  --accent-blue: #4f7dff;
+  --accent-blue-dim: rgba(79, 125, 255, 0.15);
+  --accent-green: #34d89b;
+  --accent-green-dim: rgba(52, 216, 155, 0.15);
+  --accent-amber: #f5a623;
+  --accent-amber-dim: rgba(245, 166, 35, 0.15);
+  --accent-purple: #a78bfa;
+  --accent-purple-dim: rgba(167, 139, 250, 0.15);
+  --accent-red: #f87171;
+  --accent-red-dim: rgba(248, 113, 113, 0.15);
+  --node-start: #34d89b;
+  --node-task: #4f7dff;
+  --node-approval: #f5a623;
+  --node-auto: #a78bfa;
+  --node-end: #f87171;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --font-mono: 'DM Mono', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; overflow: hidden; }
+
+button {
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input, select, textarea {
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+}
+
+/* React Flow overrides */
+.react-flow__background { background: var(--bg-base); }
+.react-flow__minimap { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.react-flow__controls { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; }
+.react-flow__controls-button { background: var(--bg-card); border-bottom: 1px solid var(--border); fill: var(--text-secondary); }
+.react-flow__controls-button:hover { background: var(--bg-hover); fill: var(--text-primary); }
+.react-flow__edge-path { stroke-width: 2; }
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--bg-card);
+  border-radius: 50%;
+}
